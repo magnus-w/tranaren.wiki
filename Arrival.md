@@ -1,0 +1,3 @@
+# Arrival
+
+Regndroppar rann i strömmar snett bakåt av fartvinden och genom strilarna skymtade de svarta vågorna på sjön de färdades längs. Så svängde rälsen och den steniga stranden ersattes av tallskog. De blurrade raderna av stammar glesnade för att lämna plats åt ett industriområde (med skamfilade aluminiumfasader med flagnande färg) som i sin tur avlöstes av ett nybyggt villaområde där taken var täckta av solpaneler (och de också stod i trädgårdarna som mörka, blanka piskställningar). De enda ljuspunkterna i den mörka vagnen var skärmarna på de stolsryggar där de få passagerarna satt och arbetade. 
